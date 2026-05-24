@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #3e4d66;
+    min-height: 100vh;
+    font-family: 'Nunito', Arial, sans-serif;
+}
+
+.main-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 24px 60px;
+    text-align: center;
+}
+
+.title {
+    color: white;
+    font-size: 54px;
+    font-weight: 900;
+    text-shadow: 3px 4px 0 rgba(0, 0, 0, 0.4);
+    margin-bottom: 16px;
+}
+
+.instruction {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 48px;
+}
+
+#heads {
+    width: 160px;
+    height: 160px;
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+#shadow {
+    width: 100px;
+    height: 8px;
+    margin-bottom: 28px;
+}
+
+.object {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 36px;
+}
+
+.randomBtn {
+    display: inline-block;
+    background-color: #2878c4;
+    color: white;
+    font-family: 'Nunito', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 14px 52px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.randomBtn:hover {
+    transform: scale(1.1);
+}
+
+.randomBtn:active {
+    opacity: 0.6;
+}
+
+@media (max-width: 1024px) {
+    .title {
+        font-size: 46px;
+    }
+
+    .instruction {
+        font-size: 16px;
+    }
+
+    #heads {
+        width: 145px;
+        height: 145px;
+    }
+
+    #shadow {
+        width: 90px;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-section {
+        padding: 40px 24px;
+    }
+
+    .title {
+        font-size: 50px;
+    }
+
+    .instruction {
+        font-size: 17px;
+    }
+
+    #heads {
+        width: 175px;
+        height: 175px;
+    }
+
+    #shadow {
+        width: 108px;
+    }
+}
